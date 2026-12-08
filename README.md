@@ -1,7 +1,7 @@
 
 <div align="center">
-  <h1>Hi, I'm Premchand Das 👋</h1>
-  <p><strong>Co-Founder & CTO @ Covisioner | Full-Stack Developer & Product Engineer</strong></p>
+  <h1>Hi, I'm Premchand👋</h1>
+  <p><strong>@ Covisioner | Full-Stack Developer & Product Engineer</strong></p>
 
   <img src="https://komarev.com/ghpvc/?username=premchand-das&color=0e75b6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://covisioner.com"><img src="https://img.shields.io/badge/Covisioner-6C4CF1?style=flat-square&logo=googlechrome&logoColor=white" alt="Covisioner"/></a>
