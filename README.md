@@ -5,12 +5,13 @@
 
   <img src="https://komarev.com/ghpvc/?username=premchand-das&color=0e75b6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://covisioner.com"><img src="https://img.shields.io/badge/Covisioner-6C4CF1?style=flat-square&logo=googlechrome&logoColor=white" alt="Covisioner"/></a>
+   <a href="https://fitnfind.cloud"><img src="https://img.shields.io/badge/fitnfind-6C4CF1?style=flat-square&logo=googlechrome&logoColor=green" alt="fitnfind"/></a>
   <a href="mailto:premd7745@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
 ---
 
-### 🚀 About Me
+### About Me
 
 I am a technical entrepreneur, full-stack developer, and product engineer passionate about building technology that solves real-world problems.
 
@@ -18,11 +19,11 @@ As the **Co-Founder & CTO of Covisioner**, I designed and developed the platform
 
 My work spans product engineering, SaaS architecture, real-time systems, cloud infrastructure, and developer automation. I am also exploring autonomous AI agents and open-source technologies.
 
-- 🚀 **Covisioner** — Building technology that connects startups with talent.
-- 💪 **FitnFind** — Designing and engineering a multi-gym SaaS ecosystem.
-- 🇮🇳 **Samvidhan** — Building a citizen-first technology initiative for India.
-- 🧠 Exploring AI agents, multi-agent systems, and intelligent automation.
-- 🌐 Passionate about open-source software and technology for public benefit.
+- **Covisioner** — Building technology that connects startups with talent.
+- **FitnFind** — Designing and engineering a multi-gym SaaS ecosystem.
+- **Samvidhan** — Building a citizen-first technology initiative for India.
+- Exploring AI agents, multi-agent systems, and intelligent automation.
+- Passionate about open-source software and technology for public benefit.
 
 ---
 
@@ -56,7 +57,7 @@ My work spans product engineering, SaaS architecture, real-time systems, cloud i
 >
 > *Tech: Next.js, React, TypeScript, Node.js, Express, MongoDB, Redis, Socket.IO, Docker, Tailwind CSS*
 
-> **FitnFind — Multi-Gym SaaS Platform**
+> **[FitnFind](https://fitnfind.cloud) — Multi-Gym SaaS Platform**
 >
 > **Product Designer & Full-Stack Developer | Ongoing**
 >
@@ -110,7 +111,7 @@ My engineering interests and experience span:
 
 ---
 
-### 🧠 Currently Exploring
+### Currently Exploring
 
 - Autonomous AI agents and multi-agent orchestration.
 - AI-powered developer tools and workflow automation.
