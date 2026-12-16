@@ -1,49 +1,155 @@
-Build my GitHub profile README as a stack of animated SVG cards. Everything is made of squares, like the GitHub contribution graph. Use Node.js (ES modules), no framework.
 
-ABOUT ME
-GitHub username: [USERNAME]. Name for the header: [SHORT NAME, up to 8 letters]. Role: [e.g. Full stack developer who builds cinematic portfolio sites]. Location: [CITY, COUNTRY].
-About, newest first, as commit messages: [what you're building now / today], [what you're learning / this week], [something you shipped / last month], [when you started / 2024].
-Stack: [up to 16 tools].
-Projects: [4 repos: name, link, one sentence, main language, 2 or 3 tags].
-Links: [Instagram, GitHub, LinkedIn, email].
+<div align="center">
+  <h1>Hi, I'm Premchand👋</h1>
+  <p><strong>@ Covisioner | Full-Stack Developer & Product Engineer</strong></p>
 
-FILES
-- profile/config.json: every detail above. It's the only file I edit later.
-- profile/fetch.mjs: reads my public data from the GitHub GraphQL API using GITHUB_TOKEN: the contribution calendar, commits, pull requests, issues, stars, repos, followers and language sizes. Save it to profile/data/github.json. With no token, print a message and exit without an error.
-- profile/render.mjs: draws every card twice (light and dark) into profile/cards/, and writes README.md.
-- .github/workflows/profile-cards.yml: runs every day, by hand, and when I push changes to profile/ (but not profile/cards/). It installs, fetches, renders, and commits only if something changed. Give it "contents: write" permission and use the built-in GITHUB_TOKEN.
-- .gitignore: node_modules and profile/data.
-Use sharp to read the photo, simple-icons for the logos and subset-font for the font. Pin the exact versions and commit package-lock.json. If simple-icons doesn't have a logo, draw a simple line icon.
+  <img src="https://komarev.com/ghpvc/?username=premchand-das&color=0e75b6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://covisioner.com"><img src="https://img.shields.io/badge/Covisioner-6C4CF1?style=flat-square&logo=googlechrome&logoColor=white" alt="Covisioner"/></a>
+   <a href="https://fitnfind.cloud"><img src="https://img.shields.io/badge/fitnfind-6C4CF1?style=flat-square&logo=googlechrome&logoColor=green" alt="fitnfind"/></a>
+    <a href="https://scipticcore.vercel.app"><img src="https://img.shields.io/badge/skepticcore-6C4CF1?style=flat-square&logo=googlechrome&logoColor=dark-blue" alt="skepticcore"/></a>
+  <a href="mailto:premd7745@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
 
-GITHUB'S RULES
-- Cards are loaded as images, so: no JavaScript, no hover, no outside files. Animate only with CSS keyframes inside each SVG.
-- Put JetBrains Mono inside each SVG as base64, cut down to only the letters that card uses.
-- An SVG can't have clickable parts, so each project and each link is its own card wrapped in a link.
-- In README.md use <picture> with prefers-color-scheme to switch light and dark. Full-width cards are width 100%, stats/languages and projects sit in pairs at 49%, the link buttons at 23%. Give every image alt text.
+---
 
-ANIMATION
-- A card can't know when someone scrolls to it, so every card loops: build, hold, clear, build again, every 10 to 14 seconds. It should be finished and readable for most of that time.
-- Squares pop in one after another with small delays, so the build ripples across the card.
-- The resting state is always the finished card. With prefers-reduced-motion, show the finished card and no movement.
+### About Me
 
-THE CARDS (full width is 1280 wide, half width is 630)
-1. Header, 1280x420. Left: my photo cropped to my face and redrawn as a 40x40 grid of small rounded squares in 7 shades of the accent, with the plain background as empty squares. Flip the shades between light and dark mode so it always reads as a face. Right: my name in a 5x7 pixel font on a grid of squares. The grid starts as a random contribution graph, then the name's squares light up from left to right and a soft light sweeps across them. Role and location underneath.
-2. About: a git log --graph panel. Each line has a short hash made from its text, the message and the date. The newest one says (HEAD -> main). The branch line draws down as the commits appear.
-3. Stack: 8 square tiles per row, with the logo and the name, flipping in one by one.
-4. Stats, half width: commits, PRs, issues, stars and repos as towers of stacked blocks that drop in, with the number on top. Use a log scale so small numbers still show.
-5. Languages, half width: a 10x10 grid where each square is 1%, filling in square by square, with a legend.
-6. Streak: the full year graph. Then the squares of my longest streak light up one day at a time. Beside it: total contributions, current streak and longest streak, with dates.
-7. Projects: a small heading card, then four half-width cards with the repo name, description, language dot and tags.
-8. Links: four small buttons with logos.
-9. Footer: "git push origin main", a bar of squares filling up, then "Everything up-to-date".
+I am a technical entrepreneur, full-stack developer, and product engineer passionate about building technology that solves real-world problems.
 
-REAL NUMBERS
-Never invent numbers. If there is no fetched data, use sample data and put a small "Sample data" label on the cards that use it.
+As the **Co-Founder & CTO of Covisioner**, I designed and developed the platform end-to-end, taking ownership of product design, user experience, frontend and backend engineering, system architecture, and infrastructure.
 
-COLOURS (light / dark)
-- Card #FBF3EC / #140A0B, border #EAD3CC / #2E1A1C, text #1E0B0C / #FBF3EC, secondary text #7A5E5A / #A98F8B
-- Squares from empty to full: #F1E2DD #F7C6BF #F08A80 #E1141A #9A0B10 / #24100F #5A0D12 #9A1218 #E1141A #FF5A5E
-[Want another colour? Say: "use [blue] instead of red and rebuild all of these shades from it".]
+My work spans product engineering, SaaS architecture, real-time systems, cloud infrastructure, and developer automation. I am also exploring autonomous AI agents and open-source technologies.
 
-CHECK IT
-Render the cards, check that every SVG is valid, and make a simple local preview page that shows them in light and dark at GitHub's README width. Run it and give me the link. Don't push anything: I'll do that.
+- **Covisioner** — Building technology that connects startups with talent.
+- **FitnFind** — Designing and engineering a multi-gym SaaS ecosystem.
+- **Samvidhan** — Building a citizen-first technology initiative for India.
+- Exploring AI agents, multi-agent systems, and intelligent automation.
+- Passionate about open-source software and technology for public benefit.
+
+---
+
+### 🛠️ The Tech Matrix
+
+| Category | Technologies |
+| :--- | :--- |
+| **Programming Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Frontend Engineering** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white) |
+| **Backend Engineering** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=postman&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) |
+| **Databases & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) |
+| **UI, Animation & 3D** | ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white) |
+| **State & Data Management** | ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) |
+| **Security & Authentication** | ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![OAuth](https://img.shields.io/badge/OAuth-4285F4?style=flat-square) ![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3068B7?style=flat-square&logo=zod&logoColor=white) |
+| **DevOps & Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Testing & Reliability** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![Supertest](https://img.shields.io/badge/Supertest-333333?style=flat-square) |
+
+---
+
+### ⚡ Featured Implementations
+
+> **[Covisioner](https://covisioner.com) — Startup Discovery & Hiring Platform**
+>
+> **Co-Founder & CTO**
+>
+> * Designed and developed the entire platform end-to-end, from product conception and UI/UX to application architecture and infrastructure.
+> * Built a startup discovery and hiring ecosystem connecting startups with students, graduates, professionals, and aspiring startup builders.
+> * Engineered full-stack systems using Next.js, Express, MongoDB, Redis, and real-time communication through Socket.IO.
+> * Integrated authentication, media management, email services, caching, security middleware, and automated testing.
+> * Established containerized infrastructure and development workflows.
+>
+> *Tech: Next.js, React, TypeScript, Node.js, Express, MongoDB, Redis, Socket.IO, Docker, Tailwind CSS*
+
+> **[FitnFind](https://fitnfind.cloud) — Multi-Gym SaaS Platform**
+>
+> **Product Designer & Full-Stack Developer | Ongoing**
+>
+> * Designing and developing the complete product end-to-end.
+> * Architected a TypeScript-based modular monolith organized around bounded business domains.
+> * Designed a multi-tenant architecture supporting gym owners, trainers, members, and platform administrators.
+> * Implemented authentication, token rotation, role-based authorization, gym discovery, onboarding, and tenant-isolated operations.
+> * Built the engineering foundation for memberships, bookings, digital passes, and gym management.
+> * Established database migrations, automated testing, structured logging, and infrastructure health monitoring.
+>
+> *Tech: React, TypeScript, Vite, Node.js, Express, PostgreSQL, Prisma, Redis, Socket.IO, Docker*
+
+> **Samvidhan — Civic Technology for the People of India**
+>
+> **Public-Interest Initiative | Foundation & Research Phase**
+>
+> *Know your rights. Understand your duties. Access information. Participate with confidence.*
+>
+> An independent, non-partisan, citizen-first digital initiative aimed at making India's Constitution, laws, public information, government services, and lawful remedies accessible to everyday people.
+>
+> The mission is to ensure that people do not need a law degree to understand their constitutional protections, exercise their right to information, access legal aid, or navigate public services.
+>
+> **Planned focus areas:**
+>
+> * Constitutional literacy, fundamental rights, and duties.
+> * RTI education, drafting assistance, and citizen grievance navigation.
+> * Government schemes, public services, and legal aid discovery.
+> * Civic awareness, democratic institutions, and public transparency.
+> * Multilingual, accessible, and source-grounded digital experiences.
+> * Responsible AI assistance and future open-source collaboration.
+>
+> Built on the principles of independence, transparency, privacy, accessibility, and verified information.
+>
+> *Planned as an open-source initiative for public benefit.*
+
+---
+
+### 🏗️ Engineering & Architecture
+
+My engineering interests and experience span:
+
+- End-to-end product design and development.
+- Full-stack application architecture.
+- Modular monoliths and domain-oriented design.
+- Multi-tenant SaaS systems.
+- REST APIs and real-time communication.
+- Database design, caching, and performance optimization.
+- Authentication, authorization, and application security.
+- Containerization, CI/CD, and infrastructure monitoring.
+- Automated testing and application reliability.
+
+---
+
+### Currently Exploring
+
+- Autonomous AI agents and multi-agent orchestration.
+- AI-powered developer tools and workflow automation.
+- Large Language Models and agentic systems.
+- Open-source software development.
+- Scalable system design and software architecture.
+- Civic technology and responsible AI.
+
+---
+
+### 🌐 Open Source & Public Impact
+
+I believe technology should not only solve business problems but also empower people, improve access to information, and create opportunities.
+
+Through open-source development, developer tooling, and initiatives like Samvidhan, I aim to contribute to a more accessible and collaborative technology ecosystem.
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=premchand-das&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=premchand-das&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/premchand-das?tab=repositories">Explore My Repositories</a>
+  ·
+  <a href="https://github.com/premchand-das">Contribution History</a>
+</p>
+
+---
+
+<div align="center">
+  <strong>Building products. Engineering systems. Empowering people.</strong>
+</div>
+
