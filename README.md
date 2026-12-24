@@ -8,7 +8,7 @@
    <a href="https://fitnfind.cloud"><img src="https://img.shields.io/badge/fitnfind-6C4CF1?style=flat-square&logo=googlechrome&logoColor=green" alt="fitnfind"/></a>
     <a href="https://scipticcore.vercel.app"><img src="https://img.shields.io/badge/skepticcore-6C4CF1?style=flat-square&logo=googlechrome&logoColor=dark-blue" alt="skepticcore"/></a>
     <a href="https://reels.covisioner.com/"><img src="https://img.shields.io/badge/reelflow-6C4CF1?style=flat-square&logo=googlechrome&logoColor=dark-red" alt="reelflow"/></a>
-  <a href="mailto:premd7745@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+ 
 </div>
 
 ---
